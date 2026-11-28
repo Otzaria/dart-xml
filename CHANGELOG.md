@@ -2,7 +2,7 @@
 
 ## 7.2.0 (Unpublished)
 
-- Dart 3.14 requirement.
+- Retain Dart 3.13 compatibility in the Otzaria fork.
 - Delegate `XmlEventIterator` and `XmlEventDecoder` to the generic streaming and iteration infrastructure in `package:petitparser/stream.dart`.
 
 ## 7.1.0
